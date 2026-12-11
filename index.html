@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XClient - Minecraft Launcher</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050805;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 9%;
+    border-bottom: 1px solid #17351e;
+}
+
+.logo {
+    color: #39ff14;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #39ff14;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+        radial-gradient(ellipse at center, #12351b 0%, #050805 65%);
+}
+
+.tag {
+    color: #39ff14;
+    border: 1px solid #39ff14;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    font-weight: 900;
+}
+
+h1 span {
+    color: #39ff14;
+    text-shadow: 0 0 30px #39ff1460;
+}
+
+.description {
+    color: #a5afa5;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 25px 0 35px;
+}
+
+.download {
+    background: #39ff14;
+    color: #061006;
+    text-decoration: none;
+    padding: 19px 45px;
+    font-size: 17px;
+    font-weight: 900;
+    border-radius: 7px;
+    transition: .2s;
+    box-shadow: 0 0 30px #39ff1430;
+}
+
+.download:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 45px #39ff1470;
+}
+
+.note {
+    color: #667066;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+section h2 span {
+    color: #39ff14;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.feature {
+    background: #0b120c;
+    border: 1px solid #1b3820;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: left;
+}
+
+.feature h3 {
+    color: #39ff14;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #929c92;
+    line-height: 1.6;
+}
+
+footer {
+    border-top: 1px solid #17351e;
+    padding: 30px;
+    text-align: center;
+    color: #667066;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">XCLIENT</div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#download">Download</a>
+    </nav>
+</header>
+
+<main>
+    <div class="hero" id="inicio">
+        <div class="tag">MINECRAFT LAUNCHER</div>
+
+        <h1>SEU MINECRAFT.<br><span>SEU ESTILO.</span></h1>
+
+        <p class="description">
+            Conheça o XClient, um launcher com interface moderna,
+            configurações personalizadas e uma experiência diferente
+            para jogar Minecraft.
+        </p>
+
+        <a class="download"
+           href="https://github.com/SEU_USUARIO/XClient/releases/latest/download/XClient.exe">
+            ↓ BAIXAR XCLIENT
+        </a>
+
+        <p class="note">Windows • 64 bits • Download gratuito</p>
+    </div>
+
+    <section id="recursos">
+        <h2>POR QUE <span>XCLIENT?</span></h2>
+
+        <div class="features">
+            <div class="feature">
+                <h3>⚡ Desempenho</h3>
+                <p>Personalize as configurações para sua experiência de jogo.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🎨 Personalização</h3>
+                <p>Explore armário, loja e cosméticos disponíveis no launcher.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🚀 Simplicidade</h3>
+                <p>Uma interface organizada para acessar seu Minecraft.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="download">
+        <h2>PRONTO PARA <span>JOGAR?</span></h2>
+        <p class="description">
+            Baixe o XClient e conheça uma nova maneira de iniciar seu Minecraft.
+        </p>
+
+        <a class="download"
+           href="https://github.com/SEU_USUARIO/XClient/releases/latest/download/XClient.exe">
+            BAIXAR AGORA
+        </a>
+    </section>
+</main>
+
+<footer>
+    XCLIENT © 2026 — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
